@@ -1,16 +1,41 @@
-# toku_app
+# Toku App
 
-A new Flutter project.
+Learn Japanese the easy, fast and fun way — a Flutter app with audio, pictures and phrases.
 
-## Getting Started
+## What it teaches
 
-This project is a starting point for a Flutter application.
+- **Numbers** — learn Japanese numbers with audio
+- **Colors** — learn Japanese colors with audio
+- **Family Members** — learn family words with audio
+- **Phrases** — common Japanese phrases with audio
 
-A few resources to get you started if this is your first Flutter project:
+Tap a card on the home page to open a category, tap an item to hear it pronounced.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Tech
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter, Dart ^3.6
+- `audioplayers` for pronunciation audio
+- Custom fonts and asset images/icons in `assets/`
+
+## Run
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Project structure
+
+- `lib/main.dart` — app entry, `TokuApp`
+- `lib/screens/home_page.dart` — home, category list
+- `lib/screens/numbers_page.dart` — numbers
+- `lib/screens/colors_page.dart` — colors
+- `lib/screens/members_page.dart` — family members
+- `lib/screens/phrases_page.dart` — phrases
+- `lib/components/` — shared category / list item widgets
+- `lib/models/` — data models
+- `assets/` — icons and audio
+
+## Author
+
+Mohamed Abed ([@M5Abed](https://github.com/M5Abed))
